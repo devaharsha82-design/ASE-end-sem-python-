@@ -1,0 +1,45 @@
+
+# Python Calculator Project
+
+print("================================")
+print("       PYTHON CALCULATOR")
+print("================================")
+
+print("1. Addition (+)")
+print("2. Subtraction (-)")
+print("3. Multiplication (*)")
+print("4. Division (/)")
+
+# Get user choice
+choice = input("Enter your choice (1-4): ")
+
+# Get two numbers
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+# Perform calculation
+if choice == '1':
+    result = num1 + num2
+    print("Addition Result =", result)
+
+elif choice == '2':
+    result = num1 - num2
+    print("Subtraction Result =", result)
+
+elif choice == '3':
+    result = num1 * num2
+    print("Multiplication Result =", result)
+
+elif choice == '4':
+    if num2 != 0:
+        result = num1 / num2
+        print("Division Result =", result)
+    else:
+        print("Error! Cannot divide by zero.")
+
+else:
+    print("Invalid choice! Please select 1-4.")
+
+print("================================")
+print("       THANK YOU!")
+print("================================")
