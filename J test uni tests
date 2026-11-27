@@ -1,0 +1,35 @@
+# This cell contains the Java code for JUnit testing
+java_junit_code = """
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+
+class CalculatorTest {
+
+    // Unit Test 1: Test basic arithmetic operations
+    @Test
+    void testBasicOperations() {
+        // Assuming a simple Calculator implementation in Java
+        Calculator calc = new Calculator();
+        
+        assertEquals(15.0, calc.add(10.0, 5.0), "10 + 5 should equal 15");
+        assertEquals(5.0, calc.subtract(10.0, 5.0), "10 - 5 should equal 5");
+        assertEquals(50.0, calc.multiply(10.0, 5.0), "10 * 5 should equal 50");
+    }
+
+    // Unit Test 2: Test division and edge cases (division by zero)
+    @Test
+    void testDivisionAndEdgeCases() {
+        Calculator calc = new Calculator();
+        
+        assertEquals(2.0, calc.divide(10.0, 5.0), "10 / 5 should equal 2");
+        
+        // Assert that dividing by zero throws an IllegalArgumentException
+        Exception exception = assertThrows(IllegalArgumentException.class, () -> {
+            calc.divide(10.0, 0.0);
+        });
+        
+        assertEquals("Cannot divide by zero", exception.getMessage());
+    }
+}
+"""
+print("Java JUnit code ready for download or integration!")
